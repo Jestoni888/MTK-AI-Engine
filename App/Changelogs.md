@@ -1,5 +1,12 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.0
+
+- Added Minimal launcher with a features of
+- Convert your video to live wallpaper both in lockscreen & homescreen 
+- Custom widgets for homescreen
+- More features to explore
+
 Extreme Manager 1.4.9
 
 - Changing all overlay UI to dark frost (Everything)
