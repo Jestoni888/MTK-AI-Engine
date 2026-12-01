@@ -1,5 +1,11 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.1
+
+#Minimal launcher
+- Added Depth wallpaper effect
+- Added 3D motion effect
+
 Extreme Manager 1.5.0
 
 - Added Minimal launcher with a features of
