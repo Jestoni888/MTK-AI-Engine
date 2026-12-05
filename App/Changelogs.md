@@ -1,5 +1,11 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.3
+
+#Minimal launcher
+- Added Pie control features 
+- Some fixes
+
 Extreme Manager 1.5.2
 
 - Some fixes
