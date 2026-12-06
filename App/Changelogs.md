@@ -4,7 +4,7 @@ Extreme Manager 1.5.3
 
 #Minimal launcher
 - Added Pie control features 
-- Some fixes
+- Some fixes (Ex. Screen recorder no sounds in actual)
 
 Extreme Manager 1.5.2
 
