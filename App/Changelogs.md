@@ -1,5 +1,10 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.4
+
+- Added new tweaks PCIe (Peripheral Component Interconnect Express) refers to the high-speed internal data bus that connects the main processor (SoC) to critical hardware components, this tweaks merge on Scheduler encore, big credits to Rem01gaming the popular encore developer
+- Added new sidebar settings in tools tab for direct system controls Ex. Refresh rate , Scheduler , etc
+
 Extreme Manager 1.5.3
 
 #Minimal launcher
