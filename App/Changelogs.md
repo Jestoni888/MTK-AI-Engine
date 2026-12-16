@@ -1,5 +1,11 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.5
+
+- Fixing floating apps black screen on stock rom esp. XOS, HiOS
+-  Larger sidebar floating on direct control of brightness & volume
+- Added private DNS direct control in sidebar network category
+
 Extreme Manager 1.5.4
 
 - Added new tweaks PCIe (Peripheral Component Interconnect Express) refers to the high-speed internal data bus that connects the main processor (SoC) to critical hardware components, this tweaks merge on Scheduler encore, big credits to Rem01gaming the popular encore developer
