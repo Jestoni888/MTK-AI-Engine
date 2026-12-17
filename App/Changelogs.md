@@ -1,5 +1,9 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.6
+
+- Switching floating apps textureview into surfaceview for better compatibility in all stock roms & custom roms, better battery life & smoother scrolling effects 
+
 Extreme Manager 1.5.5
 
 - Fixing floating apps black screen on stock rom esp. XOS, HiOS
