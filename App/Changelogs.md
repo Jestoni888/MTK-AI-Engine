@@ -3,6 +3,7 @@
 Extreme Manager 1.5.6
 
 - Switching floating apps textureview into surfaceview for better compatibility in all stock roms & custom roms, better battery life & smoother scrolling effects 
+⚠️ for those who can't use floating app on first install, force stop extreme Manager after granting root to make it work & stable
 
 Extreme Manager 1.5.5
 
